@@ -3,7 +3,7 @@
 </div>
 
 # Hi, I'm Mijanur Rahman Oli
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&fontStyle=italic&pause=1000&color=61DAFB&size=18&width=420&lines=Full+Stack+Developer+%7C+MERN+%26+Next.js;Building+AI-powered+tools+%26+products;BSc+in+CSE" alt="Typing Effect" style="max-width:100%;height:auto;" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&fontStyle=italic&pause=1000&color=61DAFB&size=18&width=420&lines=Software+Develope;Building+AI-powered+tools+%26+products;BSc+in+CSE" alt="Typing Effect" style="max-width:100%;height:auto;" />
 
 ## About Me
 
