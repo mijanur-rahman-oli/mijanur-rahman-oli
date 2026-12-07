@@ -7,7 +7,7 @@
 
 ## About Me
 
-I'm a Full Stack Developer with 2+ years of experience designing and building scalable, maintainable web applications using modern technologies.
+I'm a Software Developer with 2+ years of experience designing and building scalable, maintainable web applications using modern technologies.
 
 - **Experience:** Software Developer Intern at **Itransition**; drove engineering and operations at **Meson**
 - **Currently building:** SaaS platforms and multi-tenant applications for growing businesses
